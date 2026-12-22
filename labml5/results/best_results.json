@@ -1,0 +1,60 @@
+{
+    "best": [
+        {
+            "algorithm": "K-Means",
+            "parameters": "init=k-means++; n_init=10",
+            "requested_k": 6,
+            "actual_k": 6,
+            "ARI": 0.41976903240583807,
+            "NMI": 0.5591718396515254,
+            "silhouette": 0.2133256323704552,
+            "DB": 1.5760981501084406,
+            "matched_accuracy": 0.5396640450529178,
+            "fit_seconds": 0.17068209871649742,
+            "best_in_algorithm": true,
+            "winner": true
+        },
+        {
+            "algorithm": "Agglomerative",
+            "parameters": "linkage=ward",
+            "requested_k": 6,
+            "actual_k": 6,
+            "ARI": 0.3602284129580054,
+            "NMI": 0.5334112202410338,
+            "silhouette": 0.1912148674507129,
+            "DB": 1.6696840061734877,
+            "matched_accuracy": 0.5257792018642586,
+            "fit_seconds": 4.185036100447178,
+            "best_in_algorithm": true,
+            "winner": false
+        },
+        {
+            "algorithm": "BIRCH",
+            "parameters": "threshold=4; branching_factor=50",
+            "requested_k": 6,
+            "actual_k": 6,
+            "ARI": 0.3354798134554572,
+            "NMI": 0.5226400253217187,
+            "silhouette": 0.388130396760983,
+            "DB": 1.4811519265208972,
+            "matched_accuracy": 0.4163511020487426,
+            "fit_seconds": 1.1905848998576403,
+            "best_in_algorithm": true,
+            "winner": false
+        }
+    ],
+    "winner": {
+        "algorithm": "K-Means",
+        "parameters": "init=k-means++; n_init=10",
+        "requested_k": 6,
+        "actual_k": 6,
+        "ARI": 0.41976903240583807,
+        "NMI": 0.5591718396515254,
+        "silhouette": 0.2133256323704552,
+        "DB": 1.5760981501084406,
+        "matched_accuracy": 0.5396640450529178,
+        "fit_seconds": 0.17068209871649742,
+        "best_in_algorithm": true,
+        "winner": true
+    }
+}
